@@ -95,7 +95,7 @@ O servidor de desenvolvimento abre em `http://localhost:3000`. Sem variáveis de
 Observações:
 
 - O `generate-sitemap` consulta o Sanity. Sem acesso à rede, ele gera só as páginas fixas e avisa; não faça commit desse `sitemap.xml` reduzido.
-- Falha no IndexNow não derruba o build (o `postbuild` só avisa). Ele precisa que o arquivo da chave (`public/GPArquitetura-3d9f8c2e1a7b4d6f.txt`) esteja acessível no domínio publicado.
+- Falha no IndexNow não derruba o build (o `postbuild` só avisa). Ele precisa que o arquivo da chave (`public/efa90cc7c0e1425abb9cfa8bb6465caf.txt`) esteja acessível no domínio publicado.
 
 ## Variáveis de ambiente
 

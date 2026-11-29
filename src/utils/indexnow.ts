@@ -28,7 +28,7 @@
  * - This key is NOT secret
  * - IndexNow keys are intentionally public
  */
-const INDEXNOW_KEY = 'GPArquitetura-3d9f8c2e1a7b4d6f';
+const INDEXNOW_KEY = 'efa90cc7c0e1425abb9cfa8bb6465caf';
 
 /**
  * Canonical host for the site.

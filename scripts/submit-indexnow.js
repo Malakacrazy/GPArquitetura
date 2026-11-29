@@ -6,7 +6,7 @@ import { promisify } from 'util';
 const parseXML = promisify(parseString);
 
 // IndexNow configuration
-const INDEXNOW_KEY = 'GPArquitetura-3d9f8c2e1a7b4d6f';
+const INDEXNOW_KEY = 'efa90cc7c0e1425abb9cfa8bb6465caf';
 const HOST = 'studioaraci.com.br';
 const KEY_LOCATION = `https://${HOST}/${INDEXNOW_KEY}.txt`;
 
